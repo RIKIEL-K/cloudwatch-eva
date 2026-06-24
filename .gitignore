@@ -1,0 +1,41 @@
+.cdk.staging
+cdk.out/
+
+# Dependencies
+node_modules/
+
+
+dist/
+*.js
+*.d.ts
+*.js.map
+
+!jest.config.js
+
+.env
+.env.*
+!.env.example
+
+
+.aws/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Yarn
+yarn-error.log
+.yarn/
